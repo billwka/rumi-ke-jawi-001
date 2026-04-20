@@ -1,0 +1,13 @@
+type Rule = 
+ record {
+   id: nat;
+   jawi: text;
+   rumi: text;
+ };
+service : {
+  addRule: (rumi: text, jawi: text) -> (Rule);
+  deleteRule: (id: nat) -> (bool);
+  listRules: () -> (vec Rule) query;
+  transliterate: ("text": text) -> (text) query;
+  updateRule: (id: nat, rumi: text, jawi: text) -> (opt Rule);
+}

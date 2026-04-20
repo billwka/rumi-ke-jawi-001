@@ -1,0 +1,21 @@
+{
+  "overview": "A simple Rumi-to-Jawi transliteration app. Type Malay text in Latin script and get instant Jawi (Arabic script) output. You can also create your own custom conversion rules that override the built-in engine.",
+  "features": [
+    "Real-time Rumi to Jawi transliteration",
+    "Custom rule editor — define your own character/word mappings",
+    "Custom rules take priority over the default engine",
+    "Copy-to-clipboard for Jawi output",
+    "Rules saved in your browser session",
+    "Clear/reset button"
+  ],
+  "category": "tool",
+  "tags": [
+    "malay",
+    "jawi",
+    "transliteration",
+    "rumi",
+    "language",
+    "text-tool"
+  ],
+  "last_updated": "2026-04-19T23:16:37.079Z"
+}

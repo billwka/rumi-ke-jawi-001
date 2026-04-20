@@ -1,0 +1,13 @@
+// Version: 1.0.0
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Rule__332559827 = {id : Nat; jawi : Text; rumi : Text};
+actor {
+  stable customRules :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Rule__332559827]];
+      var elementIndex : Nat__490723111
+    };
+  stable var nextRuleId : Nat
+};
